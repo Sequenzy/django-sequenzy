@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "django-sequenzy"
+version = "1.0.0"
+description = "Django email backend for Sequenzy transactional email"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["Django>=5.2,<7", "httpx>=0.27,<1"]
+
+[project.urls]
+Source = "https://github.com/Sequenzy/django-sequenzy"
+Documentation = "https://docs.sequenzy.com"
