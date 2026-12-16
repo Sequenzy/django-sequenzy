@@ -1,9 +1,9 @@
 # Sequenzy for Django
 
-Send Django mail through the [Sequenzy](https://www.sequenzy.com) transactional API. You need Python 3.10 or later, Django 5.2 or 6.x, a verified sender and a server-side key with transactional send access.
+Send Django mail through the [Sequenzy](https://www.sequenzy.com) transactional API. You need Python 3.10 or later, Django 5.2 or 6.x, a verified sender and a server-side key with transactional send access. Install from [PyPI](https://pypi.org/project/django-sequenzy/):
 
 ```sh
-python -m pip install git+https://github.com/Sequenzy/django-sequenzy.git@v1.0.0
+pip install django-sequenzy
 ```
 
 Add the following to your settings and supply the key through your secret manager.
